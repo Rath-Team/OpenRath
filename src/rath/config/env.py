@@ -213,6 +213,22 @@ _register(
     EnvSpec("LITELLM_MODEL", EnvKind.ROUTING, "default model for the LiteLLM client")
 )
 
+# Floo backend
+_register(
+    EnvSpec(
+        "FLOO_KEY",
+        EnvKind.SECRET,
+        "Floo api key for the floo sandbox backend (bridged to FLOO_API_KEY)",
+    )
+)
+_register(
+    EnvSpec(
+        "FLOO_API_KEY",
+        EnvKind.SECRET,
+        "Floo api key (read by the floo-sandbox SDK, not rath directly)",
+    )
+)
+
 # OpenSandbox backend
 _register(
     EnvSpec(

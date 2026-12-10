@@ -48,6 +48,11 @@ try:
 except ImportError:  # pragma: no cover -- optional ``opensandbox`` extra
     pass
 
+try:
+    from rath.backend import floo as _floo  # noqa: F401
+except ImportError:  # pragma: no cover -- optional ``floo`` extra
+    pass
+
 __all__ = [
     "Backend",
     "LocalBackend",
